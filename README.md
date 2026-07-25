@@ -88,14 +88,3 @@ To run the automated preprocessing and evaluate your regression models: 
 bash
 
 python src/train.py
-
-Use code with caution.
-├── data/                  # Raw and engineered datasets
-├── notebooks/             # Jupyter notebooks containing EDA and modeling steps
-├── models/                # Serialized production binaries (.joblib)
-├── src/
-│   ├── preprocess.py      # Label Encoding and feature engineering pipelines
-│   ├── train.py           # Automated model training and evaluation script
-│   └── inference.py       # Production loading logic using joblib
-├── requirements.txt       # Project python dependencies
-└── README.md              # Project documentation
